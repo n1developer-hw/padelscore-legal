@@ -96,3 +96,24 @@ details{border-bottom:1px solid var(--line);padding:.6rem .3rem}summary{cursor:p
   .home-hero .hero-status{margin:.5rem 0 0;font-size:.8rem}
 }
 @media(max-width:620px) and (max-height:650px){.watch-strap{width:min(65vw,27svh,12rem)}.home-hero .lead{font-size:.92rem}}
+
+/* Product landing art: CSS device cases around unmodified app screenshots. */
+.home .site-bar{background:#121c29;border-color:#354252}
+.home .site-brand,.home .site-nav a,.home .site-menu{color:#f4f8fa}
+.home .site-menu{background:#182637;border-color:#566879}
+.home .site-nav a:hover,.home .site-nav a:focus-visible{color:var(--ball)}
+.home .home-hero{background:radial-gradient(ellipse at 75% 48%,#25433f,#15273b 43%,#101722 81%)}
+.home .hero-visual figcaption{color:#cfdee3;text-align:center}
+@media(min-width:621px){
+ .product-frame{display:block;min-height:0;aspect-ratio:1.55;border:0;border-radius:0;padding:0;background:transparent}
+ .product-frame::before{display:none}
+ .product-frame .desktop-phone{position:absolute;inset:14% 12% auto 1%;padding:.28rem;border:1px solid #87939c;border-radius:6.5% / 14%;background:linear-gradient(145deg,#747b83,#24282e 35%,#555d65 100%);box-shadow:0 .9rem 2rem #03070c94}
+ .desktop-phone-shell{padding:.32rem;border-radius:6% / 13%;background:#090a0b}
+ .product-frame .desktop-phone img{border:0;box-shadow:none;border-radius:5.5% / 12%}
+ .product-frame .watch-strap{position:absolute;isolation:isolate;width:37%;right:0;bottom:0;padding:5.3% 1.8%;filter:drop-shadow(0 .55rem 1rem #03070cb0)}
+ .product-frame .watch-strap::before{content:"";position:absolute;inset:0 20%;z-index:-1;border:1px solid #737f8b;border-radius:20% / 10%;background:repeating-linear-gradient(0deg,#232933 0 2px,#373f47 2px 3px)}
+ .product-frame .watch-shell{position:relative;padding:.32rem;border:1px solid #94a1ac;border-radius:21% / 18%;background:linear-gradient(145deg,#8b9892,#424b46 27%,#1a201d 60%,#707e75)}
+ .product-frame .watch-shell::after{content:"";position:absolute;right:-.43rem;top:24%;width:.46rem;height:16%;border-radius:.23rem;background:#768289}
+ .product-frame .watch-shell img{border:0;box-shadow:none;border-radius:17% / 14%}
+}
+@media(max-width:620px){.home .home-hero{background:radial-gradient(ellipse at 47% 54%,#28453e 0%,#15283d 42%,#101722 83%)}}
