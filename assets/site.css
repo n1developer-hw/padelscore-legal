@@ -134,10 +134,10 @@ body{background:radial-gradient(ellipse at 50% 0%,var(--page-start),transparent 
 /* Product showcase aligned to the site grid, with an edge-to-edge backdrop. */
 .home main > :not(.landing-band){width:min(calc(100% - var(--side)*2),var(--width));margin-inline:auto}
 .landing-band{background:radial-gradient(ellipse at 75% 51%,var(--hero-glow),transparent 57%),var(--court);border-bottom:1px solid var(--hero-line)}
-.landing-band .home-hero{margin:0 auto;border:0;border-radius:0;background:transparent;padding-inline:0;padding-block:clamp(2rem,6.6vw,6.3rem)}
+.landing-band .home-hero{margin:0 auto;border:0;border-radius:0;background:transparent;padding-inline:0;padding-block:clamp(1.75rem,3vw,2.7rem)}
 .hero-mobile-title{display:none}
 .hero-marker{display:inline-flex;max-width:100%;margin-bottom:1rem;padding:.35rem .7rem;border:1px solid var(--hero-emphasis);border-radius:999px;font-size:.73rem;line-height:1.35;letter-spacing:.025em;text-transform:none}
-.landing-band h1{font-size:clamp(2.15rem,4.35vw,4.05rem);max-width:15ch}
+.landing-band h1{font-size:clamp(2.15rem,3.8vw,3.4rem);max-width:20ch}
 .landing-band .home-hero{grid-template-columns:1fr 1.07fr}
 .landing-band .hero-visual{margin-top:0}
 .landing-band .product-frame{aspect-ratio:1.55}
