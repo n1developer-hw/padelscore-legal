@@ -1,6 +1,5 @@
 /* Easy Padel Score design system: tokens, shared components, and page layouts. */
-:root{color-scheme:light;--bg:#f4f6f1;--panel:#fff;--ink:#13241e;--muted:#465951;--line:#d6ded7;--green:#145743;--green-dark:#0c4234;--court:#142c26;--ball:#dcfa90;--focus:#226fd1;--radius:1.15rem;--width:74rem;--side:clamp(1rem,4vw,2.4rem)}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101a16;--panel:#17251f;--ink:#eef5eb;--muted:#afc2b5;--line:#3a4b41;--green:#a9e3be;--green-dark:#d5f9df;--focus:#90c3ff}}
+:root{--radius:1rem;--width:74rem;--side:clamp(1rem,4vw,2.4rem)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 img{max-width:100%;height:auto}figure{margin:0}a{color:var(--green);text-underline-offset:.18em}a:hover{color:var(--green-dark)}[hidden]{display:none!important}
@@ -84,25 +83,13 @@ details{border-bottom:1px solid var(--line);padding:.6rem .3rem}summary{cursor:p
   .home-hero .lead{max-width:35ch;margin:.55rem auto 0;font-size:.98rem;line-height:1.45}
   .hero-visual{display:none}
   .mobile-watch{grid-area:2/1;display:grid;place-items:center;min-height:0;padding:0 .7rem}
-  .watch-strap{position:relative;isolation:isolate;width:min(70vw,30svh,17rem);padding:clamp(.75rem,2.25svh,1.4rem) .35rem}
-  .watch-strap::before{content:"";position:absolute;inset:0 20%;z-index:-1;border:1px solid #738078;border-radius:20% / 10%;background:repeating-linear-gradient(0deg,#292f2c 0 2px,#373f39 2px 3px);box-shadow:0 .6rem 1.5rem #09130e7f}
-  .watch-shell{position:relative;padding:.45rem;border:1px solid #96a39d;border-radius:21% / 18%;background:linear-gradient(145deg,#8b9892,#424b46 27%,#1a201d 60%,#707e75);box-shadow:0 .6rem 1.4rem #080c0991}
-  .watch-shell::before,.watch-shell::after{content:"";position:absolute;right:-.48rem;background:linear-gradient(90deg,#39413d,#85928a 55%,#414b44);border-radius:.23rem}
-  .watch-shell::before{top:22%;width:.5rem;height:16%}
-  .watch-shell::after{top:45%;width:.26rem;height:17%}
-  .watch-shell img{display:block;width:100%;height:auto;border-radius:17% / 14%;background:#000}
   .hero-actions{grid-area:3/1}
   .hero-actions .actions{justify-content:center;gap:.45rem;flex-direction:column;max-width:22rem;margin:0 auto}
   .home-hero .hero-status{margin:.5rem 0 0;font-size:.8rem}
 }
-@media(max-width:620px) and (max-height:650px){.watch-strap{width:min(65vw,27svh,12rem)}.home-hero .lead{font-size:.92rem}}
+@media(max-width:620px) and (max-height:650px){.home-hero .lead{font-size:.92rem}}
 
 /* Product landing art: CSS device cases around unmodified app screenshots. */
-.home .site-bar{background:#121c29;border-color:#354252}
-.home .site-brand,.home .site-nav a,.home .site-menu{color:#f4f8fa}
-.home .site-menu{background:#182637;border-color:#566879}
-.home .site-nav a:hover,.home .site-nav a:focus-visible{color:var(--ball)}
-.home .home-hero{background:radial-gradient(ellipse at 75% 48%,#25433f,#15273b 43%,#101722 81%)}
 .home .hero-visual figcaption{color:#cfdee3;text-align:center}
 @media(min-width:621px){
  .product-frame{display:block;min-height:0;aspect-ratio:1.55;border:0;border-radius:0;padding:0;background:transparent}
@@ -110,10 +97,31 @@ details{border-bottom:1px solid var(--line);padding:.6rem .3rem}summary{cursor:p
  .product-frame .desktop-phone{position:absolute;inset:14% 12% auto 1%;padding:.28rem;border:1px solid #87939c;border-radius:6.5% / 14%;background:linear-gradient(145deg,#747b83,#24282e 35%,#555d65 100%);box-shadow:0 .9rem 2rem #03070c94}
  .desktop-phone-shell{padding:.32rem;border-radius:6% / 13%;background:#090a0b}
  .product-frame .desktop-phone img{border:0;box-shadow:none;border-radius:5.5% / 12%}
- .product-frame .watch-strap{position:absolute;isolation:isolate;width:37%;right:0;bottom:0;padding:5.3% 1.8%;filter:drop-shadow(0 .55rem 1rem #03070cb0)}
- .product-frame .watch-strap::before{content:"";position:absolute;inset:0 20%;z-index:-1;border:1px solid #737f8b;border-radius:20% / 10%;background:repeating-linear-gradient(0deg,#232933 0 2px,#373f47 2px 3px)}
- .product-frame .watch-shell{position:relative;padding:.32rem;border:1px solid #94a1ac;border-radius:21% / 18%;background:linear-gradient(145deg,#8b9892,#424b46 27%,#1a201d 60%,#707e75)}
- .product-frame .watch-shell::after{content:"";position:absolute;right:-.43rem;top:24%;width:.46rem;height:16%;border-radius:.23rem;background:#768289}
- .product-frame .watch-shell img{border:0;box-shadow:none;border-radius:17% / 14%}
 }
-@media(max-width:620px){.home .home-hero{background:radial-gradient(ellipse at 47% 54%,#28453e 0%,#15283d 42%,#101722 83%)}}
+
+/* Daylight / Dark Sport-Tech palettes. Screens inside the devices never change. */
+:root{color-scheme:light;--bg:#F8FAFC;--panel:#FFF;--surface-hover:#F1F5F9;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--green:#0055FF;--green-dark:#0044CC;--focus:#0055FF;--ball:#CCFF00;--primary:#0055FF;--primary-hover:#0044CC;--primary-text:#FFF;--court:#EFF6FF;--hero-line:#D5E4F6;--hero-text:#0F172A;--hero-muted:#475569;--hero-emphasis:#0055FF;--hero-glow:#D8E9FC;--page-start:#EFF6FF;--elevation:0 4px 20px -2px #0f172a0d,0 1px 3px #0f172a0a}
+@media(prefers-color-scheme:dark){
+ :root:not([data-theme]){color-scheme:dark;--bg:#0B0F17;--panel:#131A26;--surface-hover:#1C2536;--ink:#FFF;--muted:#A8B5C8;--line:#232E42;--green:#93BCFF;--green-dark:#CDDEFF;--focus:#A6CFFF;--primary:#CCFF00;--primary-hover:#D9FF33;--primary-text:#0B0F17;--court:#131A26;--hero-line:#232E42;--hero-text:#FFF;--hero-muted:#A8B5C8;--hero-emphasis:#CCFF00;--hero-glow:#233B37;--page-start:#162238;--elevation:none}
+}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0B0F17;--panel:#131A26;--surface-hover:#1C2536;--ink:#FFF;--muted:#A8B5C8;--line:#232E42;--green:#93BCFF;--green-dark:#CDDEFF;--focus:#A6CFFF;--primary:#CCFF00;--primary-hover:#D9FF33;--primary-text:#0B0F17;--court:#131A26;--hero-line:#232E42;--hero-text:#FFF;--hero-muted:#A8B5C8;--hero-emphasis:#CCFF00;--hero-glow:#233B37;--page-start:#162238;--elevation:none}
+body{background:radial-gradient(ellipse at 50% 0%,var(--page-start),transparent 44rem),var(--bg)}
+.site-bar,.site-footer{background:var(--panel)}
+.button,.navpill,.language{border-radius:10px}
+.button--primary,.navpill.primary{background:var(--primary);border-color:var(--primary);color:var(--primary-text)}
+.button--primary:hover,.navpill.primary:hover{background:var(--primary-hover);color:var(--primary-text)}
+.home-hero,.intro-panel{color:var(--hero-text);background:radial-gradient(ellipse at 72% 54%,var(--hero-glow),transparent 63%),var(--court);border:1px solid var(--hero-line)}
+.home-hero .eyebrow,.intro-panel .eyebrow{color:var(--hero-emphasis)}
+.home-hero .lead,.intro-panel .lead,.home-hero .hero-status,.home .hero-visual figcaption,.hero-visual figcaption,.home-hero .intro-panel .intro,.intro-panel .intro{color:var(--hero-muted)}
+.home-hero .button--quiet{background:var(--panel);color:var(--ink);border-color:var(--line)}
+.home-hero .button--quiet:hover{background:var(--surface-hover);border-color:var(--green)}
+.card,.guide-card,.toc-panel,.step{box-shadow:var(--elevation)}
+.guide-card a:hover{background:var(--surface-hover)}
+.theme-control{font-size:.87rem}
+.wear-art{position:relative;display:grid;place-items:center;aspect-ratio:.63;overflow:clip;filter:drop-shadow(0 .55rem .65rem #0b0f1740)}
+.wear-art img,.product-frame .wear-art img{position:absolute;display:block;width:178%;max-width:none;height:auto;left:50%;top:50%;transform:translate(-50%,-50%);border:0;border-radius:0;background:transparent;box-shadow:none;
+ /* Clip only the white margin around the original render, not the watch face. */
+ clip-path:polygon(39% 8.2%,42.1% 6.4%,58% 6.4%,61.3% 8.3%,62.7% 20.1%,64.8% 21.1%,70.6% 33.2%,72.7% 32.2%,74.4% 34.3%,76.3% 37.5%,75.5% 38.8%,74.2% 39.9%,76.1% 43.1%,76.5% 49.2%,76.1% 56.9%,74.4% 60.5%,74.3% 62.3%,70.6% 69%,69.1% 69.9%,64.4% 79.4%,62.6% 80.1%,61.4% 91.3%,58% 93.1%,42% 93.1%,38.8% 91.4%,37.5% 80.1%,35.2% 79.3%,28% 66.2%,23.9% 57.2%,23.4% 52.3%,23.6% 42.8%,26.7% 36.3%,35.5% 21.3%,37.6% 20.4%)}
+@media(min-width:621px){.product-frame .wear-art{position:absolute;right:0;bottom:-1%;width:35%;z-index:1}.product-frame .desktop-phone{right:13%}}
+@media(max-width:620px){.home-hero{background:radial-gradient(ellipse at 50% 52%,var(--hero-glow),transparent 62%),var(--court);border-inline:0}.mobile-watch .wear-art{width:min(65vw,28svh,15rem)}}
+@media(max-width:620px) and (max-height:650px){.mobile-watch .wear-art{width:min(56vw,24svh,11rem)}}
