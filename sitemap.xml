@@ -22,5 +22,17 @@
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://padelscore.top/guides/es/</loc></url>
+  <url><loc>https://padelscore.top/guides/es/primer-partido/</loc></url>
+  <url><loc>https://padelscore.top/guides/es/primera-pala/</loc></url>
+  <url><loc>https://padelscore.top/guides/es/jugar-sin-pareja/</loc></url>
+  <url><loc>https://padelscore.top/guides/es/contar-puntos/</loc></url>
+  <url><loc>https://padelscore.top/guides/es/tie-break/</loc></url>
+  <url><loc>https://padelscore.top/guides/en/</loc></url>
+  <url><loc>https://padelscore.top/guides/en/first-match/</loc></url>
+  <url><loc>https://padelscore.top/guides/en/first-racket/</loc></url>
+  <url><loc>https://padelscore.top/guides/en/find-players/</loc></url>
+  <url><loc>https://padelscore.top/guides/en/scoring/</loc></url>
+  <url><loc>https://padelscore.top/guides/en/tie-break/</loc></url>
 </urlset>
 
