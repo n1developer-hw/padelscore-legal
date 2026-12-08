@@ -131,3 +131,24 @@ body{background:radial-gradient(ellipse at 50% 0%,var(--page-start),transparent 
 .wear-art img.wear-screen,.product-frame .wear-art img.wear-screen{
  width:86.2%;left:50.4%;top:50.1%;border-radius:50%;clip-path:circle(50%);background:#000
 }
+
+/* Product showcase aligned to the site grid, with an edge-to-edge backdrop. */
+.home main > :not(.landing-band){width:min(calc(100% - var(--side)*2),var(--width));margin-inline:auto}
+.landing-band{background:radial-gradient(ellipse at 75% 51%,var(--hero-glow),transparent 57%),var(--court);border-bottom:1px solid var(--hero-line)}
+.landing-band .home-hero{margin:0 auto;border:0;border-radius:0;background:transparent;padding-inline:0;padding-block:clamp(2rem,6.6vw,6.3rem)}
+.hero-mobile-title{display:none}
+.hero-marker{display:inline-flex;max-width:100%;margin-bottom:1rem;padding:.35rem .7rem;border:1px solid var(--hero-emphasis);border-radius:999px;font-size:.73rem;line-height:1.35;letter-spacing:.025em;text-transform:none}
+.landing-band h1{font-size:clamp(2.15rem,4.35vw,4.05rem);max-width:15ch}
+.landing-band .home-hero{grid-template-columns:1fr 1.07fr}
+.landing-band .hero-visual{margin-top:0}
+.landing-band .product-frame{aspect-ratio:1.55}
+.landing-band .product-frame .desktop-phone{inset:10% 12% auto 0}
+.landing-band .product-frame .wear-art{width:37%}
+@media(max-width:620px){
+ .landing-band{background:transparent}
+ .landing-band .home-hero{width:100%;margin:0;grid-template-columns:1fr;padding:clamp(.9rem,3vh,1.8rem) var(--side) clamp(1.05rem,3.8vh,2.1rem);background:radial-gradient(ellipse at 50% 52%,var(--hero-glow),transparent 62%),var(--court)}
+ .hero-mobile-title{display:inline}
+ .hero-wide-title{display:none}
+ .hero-marker{padding:0;border:0;letter-spacing:.11em;text-transform:uppercase}
+ .landing-band h1{font-size:clamp(2rem,8vw,3.25rem)}
+}
