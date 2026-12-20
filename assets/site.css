@@ -45,7 +45,7 @@ h1,h2,h3{line-height:1.13;letter-spacing:-.036em;margin:0}h1{font-size:clamp(2re
 details{border-bottom:1px solid var(--line);padding:.6rem .3rem}summary{cursor:pointer;min-height:44px;padding:.45rem 0;font-weight:700}
 .download-grid .timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.download-grid .step{background:var(--bg)}.download-grid .step .actions{justify-content:flex-start!important}#contact a{overflow-wrap:anywhere}
 .intro-panel h1{max-width:19ch;font-size:clamp(2rem,5vw,4rem)}.intro-panel .intro{color:#d5e4d8}
-.guide-grid{padding:0;list-style:none;margin:1.45rem 0}.guide-card{padding:0;overflow:hidden}.guide-card a{display:flex;flex-direction:column;min-height:10.4rem;padding:1.1rem;color:var(--ink);text-decoration:none}.guide-card a:focus-visible{outline-offset:-4px}.guide-card a:hover{background:var(--bg)}.guide-card p{color:var(--muted);margin:.35rem 0 .95rem}.guide-card .read{color:var(--green);margin-top:auto;font-size:.88rem;font-weight:750}.guide-card h2{font-size:1.31rem}.guide-card:first-child{grid-column:span 2}
+.guide-grid{padding:0;list-style:none;margin:1.45rem 0}.guide-card{display:flex;padding:0;overflow:hidden}.guide-card a{display:flex;flex:1;min-width:0;flex-direction:column;min-height:10.4rem;padding:1.1rem;color:var(--ink);text-decoration:none}.guide-card a:focus-visible{outline-offset:-4px}.guide-card a:hover{background:var(--bg)}.guide-card p{color:var(--muted);margin:.35rem 0 .95rem}.guide-card .read{color:var(--green);margin-top:auto;font-size:.88rem;font-weight:750}.guide-card h2{font-size:1.31rem}.guide-card:first-child{grid-column:span 2}
 .article-wrap{margin-top:clamp(1.25rem,4vw,3rem)}
 .breadcrumb{display:flex;gap:.55rem;align-items:center;flex-wrap:wrap;margin-bottom:.75rem;color:var(--muted);font-size:.9rem}.breadcrumb a{display:inline-flex;min-height:44px;align-items:center}
 .article-layout{display:grid;grid-template-columns:minmax(0,47rem) minmax(12rem,1fr);gap:clamp(1.2rem,4vw,3.8rem);align-items:start}
@@ -66,7 +66,7 @@ details{border-bottom:1px solid var(--line);padding:.6rem .3rem}summary{cursor:p
 .toc-panel .toc-disclosure{padding:0;border:0}
 .toc-panel summary{padding:0;align-content:center}
 @media(min-width:851px){.toc-panel summary{cursor:default;list-style:none;min-height:0;margin-bottom:.3rem;pointer-events:none}.toc-panel summary::-webkit-details-marker{display:none}}
-@media(max-width:620px){.site-bar-inner{gap:.65rem;justify-content:flex-start}.site-brand{margin-right:auto}.site-menu{margin-left:auto}.header-actions{margin-left:0}.header-actions:has(.language) .language{min-width:44px}.header-actions>.button{display:none}.header-actions:not(:has(.language)){display:none}.site-nav a.menu-app{display:inline-flex;font-weight:800;color:var(--green)} .site-nav{padding-bottom:.25rem}}
+@media(max-width:620px){.site-bar-inner{gap:.65rem;justify-content:flex-start}.site-brand{margin-right:auto}.site-menu{margin-left:auto}.header-actions{margin-left:0}.header-actions:has(.language) .language{min-width:44px}.header-actions>.button--primary{display:none}.site-nav a.menu-app{display:inline-flex;font-weight:800;color:var(--green)} .site-nav{padding-bottom:.25rem}}
 
 /* Mobile landing: one real watch screenshot, with the same links and document URL as desktop. */
 .home-hero{row-gap:0}
@@ -116,7 +116,8 @@ body{background:radial-gradient(ellipse at 50% 0%,var(--page-start),transparent 
 .home-hero .button--quiet:hover{background:var(--surface-hover);border-color:var(--green)}
 .card,.guide-card,.toc-panel,.step{box-shadow:var(--elevation)}
 .guide-card a:hover{background:var(--surface-hover)}
-.theme-control{font-size:.87rem}
+.header-actions .theme-control{font-size:.87rem;min-width:44px;min-height:44px;white-space:nowrap;padding-inline:.65rem}.theme-control svg{flex:none}
+@media(max-width:1020px){.header-actions .theme-control{padding-inline:.4rem}.theme-control span{display:none}}
 .wear-art{position:relative;display:grid;place-items:center;aspect-ratio:.63;overflow:clip;filter:drop-shadow(0 .55rem .65rem #0b0f1740)}
 .wear-art img,.product-frame .wear-art img{position:absolute;display:block;width:178%;max-width:none;height:auto;left:50%;top:50%;transform:translate(-50%,-50%);border:0;border-radius:0;background:transparent;box-shadow:none;
  /* Clip only the white margin around the original render, not the watch face. */

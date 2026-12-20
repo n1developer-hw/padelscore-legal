@@ -15,7 +15,12 @@
     if (!button) return;
     const es = document.documentElement.lang === 'es';
     const labels = es ? ['Tema: sistema','Tema: claro','Tema: oscuro'] : ['Theme: system','Theme: light','Theme: dark'];
-    const label = () => { button.textContent = labels[values.indexOf(theme)]; };
+    const label = () => {
+      const current = labels[values.indexOf(theme)];
+      button.querySelector('span').textContent = current;
+      button.setAttribute('aria-label', current);
+      button.title = current;
+    };
     label();
     button.hidden = false;
     button.addEventListener('click', () => {
